@@ -1,0 +1,376 @@
+# ClipIt translation file.
+# Copyright (C) 2010-2019 Cristian Henzel <oss@rspwn.com>
+# This file is distributed under the same license as the ClipIt package.
+# Cristian Henzel <oss@rspwn.com>, 2010.
+# Ekaterine Papava <papava.e@gtu.ge>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ClipIt\n"
+"Report-Msgid-Bugs-To: Cristian Henzel <oss@rspwn.com>\n"
+"POT-Creation-Date: 2019-02-02 04:12+0200\n"
+"PO-Revision-Date: 2026-02-24 11:39+0100\n"
+"Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
+"Language-Team: Georgian <(nothing)>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+
+#: ../data/clipit-startup.desktop.in.h:1 ../data/clipit.desktop.in.h:1
+msgid "ClipIt"
+msgstr "ClipIt"
+
+#: ../data/clipit-startup.desktop.in.h:2 ../data/clipit.desktop.in.h:2
+#: ../src/main.c:1077
+msgid "Clipboard Manager"
+msgstr "ბუფერის მმართველი"
+
+#: ../src/main.c:395
+msgid "Lightweight GTK+ clipboard manager."
+msgstr "მსუბუქი GTK+ ბუფერის მმართველი."
+
+#. Actions using:
+#: ../src/main.c:465
+msgid "Actions using:"
+msgstr "ქმედებები:"
+
+#. Create menu item for empty clipboard contents
+#: ../src/main.c:474 ../src/main.c:491
+msgid "None"
+msgstr "არცერთი"
+
+#: ../src/main.c:494
+msgid "<b>None</b>"
+msgstr "<b>არაფერი</b>"
+
+#. File contained no actions so adding empty
+#. File did not open so adding empty
+#. Nothing in history so adding empty
+#: ../src/main.c:516 ../src/main.c:545 ../src/main.c:832
+msgid "Empty"
+msgstr "ცარიელი"
+
+#. Append "Remove all" item
+#: ../src/main.c:552 ../src/main.c:885 ../src/manage.c:407
+msgid "Remove all"
+msgstr "ყველას წაშლა"
+
+#. Edit actions
+#: ../src/main.c:557
+msgid "_Edit actions"
+msgstr "ქმედებ_ების ჩასწორება"
+
+#. Offline mode checkbox
+#: ../src/main.c:924
+msgid "_Offline mode"
+msgstr "_გათიშული რეჟიმი"
+
+#. Manage history
+#: ../src/main.c:933
+msgid "_Manage history"
+msgstr "ისტორიის _მართვა"
+
+#. Create the dialog
+#: ../src/manage.c:138
+msgid "Editing Clipboard"
+msgstr "ბუდერის ჩასწორება"
+
+#: ../src/manage.c:158
+msgid "_Static item"
+msgstr "_სტატიკური ელემენტი"
+
+#: ../src/manage.c:240
+msgid "Clear the history?"
+msgstr "წავშალო ისტორია?"
+
+#: ../src/manage.c:241
+msgid "Clear history"
+msgstr "ისტორიის გასუფთავება"
+
+#: ../src/manage.c:353
+msgid "Manage History"
+msgstr "ისტორიის მართვა"
+
+#: ../src/manage.c:356
+msgid " (Offline mode)"
+msgstr " (გათიშული რეჟიმი)"
+
+#: ../src/manage.c:398
+msgid "Results"
+msgstr "შედეგები"
+
+#: ../src/manage.c:403
+msgid "Edit"
+msgstr "ჩასწორება"
+
+#: ../src/manage.c:405 ../src/preferences.c:984 ../src/preferences.c:1045
+msgid "Remove"
+msgstr "წაშლა"
+
+#: ../src/manage.c:409
+msgid "Close"
+msgstr "დახურვა"
+
+#: ../src/preferences.c:182
+msgid "Save history"
+msgstr "ისტორიის შენახვა"
+
+#: ../src/preferences.c:215
+msgid "Remove history file"
+msgstr "ისტორიის ფაილის წაშლა"
+
+#. Create the dialog
+#: ../src/preferences.c:730
+msgid "Preferences"
+msgstr "მორგება"
+
+#: ../src/preferences.c:749
+msgid "Settings"
+msgstr "მორგება"
+
+#: ../src/preferences.c:757
+msgid "<b>Clipboards</b>"
+msgstr "<b>ბუფერები</b>"
+
+#: ../src/preferences.c:764
+msgid "Use _Copy (Ctrl-C)"
+msgstr "_კოპირების გამოყენება (Ctrl-C)"
+
+#: ../src/preferences.c:767
+msgid "Use _Primary (Selection)"
+msgstr "_ძირითადის გამოყენება (მონიშნული)"
+
+#: ../src/preferences.c:770
+msgid "S_ynchronize clipboards"
+msgstr "_ბუფერების სინქრონიზება"
+
+#: ../src/preferences.c:772
+msgid "_Automatically paste selected item"
+msgstr "მონიშნული ელემენტის _ავტომატური ჩასმა"
+
+#: ../src/preferences.c:781
+msgid "<b>Miscellaneous</b>"
+msgstr "<b>სხვადასხვა</b>"
+
+#: ../src/preferences.c:788
+msgid "Show _indexes in history menu"
+msgstr "_ინდექსების ჩვენება ისტორიის მენიუში"
+
+#: ../src/preferences.c:790
+msgid "S_ave URIs"
+msgstr "URI-ების შენ_ახვა"
+
+#: ../src/preferences.c:792
+msgid "Capture _hyperlinks only"
+msgstr "მხოლოდ _ჰიპერბმულების ჩაჭერა"
+
+#: ../src/preferences.c:794
+msgid "C_onfirm before clearing history"
+msgstr "დადასტურება ისტ_ორიის გასუფთავებამდე"
+
+#: ../src/preferences.c:796
+msgid "_Use right-click menu"
+msgstr "მარჯვენა წკაპის მენი_უს გამოყენება"
+
+#: ../src/preferences.c:805
+msgid "History"
+msgstr "ისტორია"
+
+#: ../src/preferences.c:813
+msgid "<b>History</b>"
+msgstr "<b>ისტორია</b>"
+
+#: ../src/preferences.c:820
+msgid "Save _history"
+msgstr "_ისტორიის შენახვა"
+
+#: ../src/preferences.c:821
+msgid "Save and restore history between sessions"
+msgstr "ისტორიის შენახვა სამუშაო მაგიდის სესიებს შორის"
+
+#: ../src/preferences.c:825
+msgid "Items in history:"
+msgstr "ელემენტები ისტორიაში:"
+
+#: ../src/preferences.c:834
+msgid "Items in menu:"
+msgstr "ელემენტები მენიუში:"
+
+#: ../src/preferences.c:841
+msgid "Show _static items in menu"
+msgstr "_სტატიკური ელემენტების ჩვენება მენიუში"
+
+#: ../src/preferences.c:846
+msgid "Static items in menu:"
+msgstr "სტატიკური ელემენტების მენიუში:"
+
+#: ../src/preferences.c:854
+msgid "Purge history after _timeout"
+msgstr "ის_ტორიის წაშლა მოლოდინის დროის ამოწურვის შემდეგ"
+
+#: ../src/preferences.c:860
+msgid "Timeout seconds"
+msgstr "მოლოდინის ვადა წმ"
+
+#: ../src/preferences.c:875
+msgid "<b>Items</b>"
+msgstr "<b>ელემენტები</b>"
+
+#: ../src/preferences.c:882
+msgid "Show in a single _line"
+msgstr "ჩვენება ერთ _ხაზში"
+
+#: ../src/preferences.c:884
+msgid "Show in _reverse order"
+msgstr "ჩვენება შებრუნებული მიმდევ_რობით"
+
+#: ../src/preferences.c:888
+msgid "Character length of items:"
+msgstr "ელემენტების სიმბოლოების რაოდენობა:"
+
+#: ../src/preferences.c:897
+msgid "Omit items in the:"
+msgstr "ელემენტების ამოღება საიდან:"
+
+#: ../src/preferences.c:901
+msgid "Beginning"
+msgstr "დასაწყისი"
+
+#: ../src/preferences.c:902
+msgid "Middle"
+msgstr "შუა"
+
+#: ../src/preferences.c:903
+msgid "End"
+msgstr "დასასრული"
+
+#: ../src/preferences.c:933
+msgid "Actions"
+msgstr "ქმედებები"
+
+#. Build the actions label
+#: ../src/preferences.c:938
+msgid "Control-click ClipIt's tray icon to use actions"
+msgstr "Ctrl+წკაპი ClipIt-ის ხატულაზე საათთან ქმედებების გამოსაყენებლად"
+
+#: ../src/preferences.c:958
+msgid "Action"
+msgstr "ქმედება"
+
+#: ../src/preferences.c:965
+msgid "Command"
+msgstr "ბრძანება"
+
+#: ../src/preferences.c:980 ../src/preferences.c:1041
+msgid "Add..."
+msgstr "დამატება..."
+
+#: ../src/preferences.c:1001
+msgid "Exclude"
+msgstr "გამორიცხვა"
+
+#. Build the exclude label
+#: ../src/preferences.c:1006
+msgid ""
+"Regex list of items that should not be inserted into the history (passwords/"
+"sites that you don't need in history, etc)."
+msgstr ""
+"ელემენტების რეგგამოსის სია, რომელიც ისტორიაში არ უნდა მოხვდეს (პაროლები, "
+"საიტები, რომლებიც ისტორიაში არ გნებავთ მოხვდეს და ა.შ.)."
+
+#: ../src/preferences.c:1026
+msgid "Regex"
+msgstr "რეგექსი"
+
+#. Build the exclude windows section
+#: ../src/preferences.c:1052
+msgid "Exclude clipboard content from windows:"
+msgstr "ბუფერის შემცველობის ამოღება ფანჯრებიდან:"
+
+#: ../src/preferences.c:1059
+msgid ""
+"Regular expression to match against window name. For example\n"
+"^(keepass)|(lastpass)\n"
+"Will cause all windows starting with either 'keepass' or 'lastpass' to be "
+"ignored.\n"
+"The match is case insensitive."
+msgstr ""
+"რეგულარული გამოსახულებები, რომელიც ფანჯრის სახელს უნდა დაემთხვეს. მაგ:\n"
+"^(keepass)|(lastpass)\n"
+"გამოიწვევს, რომ ყველა ფანჯარა, რომელიც იწყება 'keepass'-ით, ან 'lastpass'-"
+"ით, გამოტოვებული იქნება.\n"
+"დამთხვევისას დიდ და პატარა ასოებს ყურადღება არ მიექცევა."
+
+#: ../src/preferences.c:1067
+msgid "Hotkeys"
+msgstr "კლავიატურის მალსახმობები"
+
+#: ../src/preferences.c:1075
+msgid "<b>Hotkeys</b>"
+msgstr "<b>კლავიატურის მალსახმობები</b>"
+
+#: ../src/preferences.c:1085
+msgid "History hotkey:"
+msgstr "ისტორიის მალსახმობი:"
+
+#: ../src/preferences.c:1094
+msgid "Actions hotkey:"
+msgstr "ქმედებების მალსახმობი:"
+
+#: ../src/preferences.c:1103
+msgid "Menu hotkey:"
+msgstr "მენიუს მალსახმობი:"
+
+#: ../src/preferences.c:1112
+msgid "Manage hotkey:"
+msgstr "მალსახმობების მართვა:"
+
+#: ../src/preferences.c:1121
+msgid "Offline mode hotkey:"
+msgstr "ქსელგარეშე რეჟიმის მალსახმობი:"
+
+#: ../src/utils.c:40 ../src/utils.c:47
+#, c-format
+msgid "Couldn't create directory: %s\n"
+msgstr "ვერ შევქმენი საქაღალდე: %s\n"
+
+#: ../src/utils.c:131
+msgid "Run as daemon"
+msgstr "დემონის რეჟიმში გაშვება"
+
+#: ../src/utils.c:138
+msgid "Do not use status icon (Ctrl-Alt-P for menu)"
+msgstr ""
+"არ გამოიყენო სტატუსის ხატულა (მენიუსთვის დააჭირეთ ღილაკებს Ctrl+Alt+P)"
+
+#: ../src/utils.c:145
+msgid "Print clipboard contents"
+msgstr "ბუფერის შემცველობის დაბეჭდვა"
+
+#: ../src/utils.c:152
+msgid "Print primary contents"
+msgstr "ძირითადი შემცველობის დაბეჭდვა"
+
+#: ../src/utils.c:164
+msgid ""
+"Clipboard CLI usage examples:\n"
+"\n"
+"  echo \"copied to clipboard\" | clipit\n"
+"  clipit \"copied to clipboard\"\n"
+"  echo \"copied to clipboard\" | clipit -c"
+msgstr ""
+"ბუფერის CLI-დან გამოყენების მაგალითები:\n"
+"\n"
+"  echo \"copied to clipboard\" | clipit \n"
+"  clipit \"copied to clipboard\"\n"
+"  echo \"copied to clipboard\" | clipit -c"
+
+#: ../src/utils.c:170
+msgid ""
+"Written by Cristian Henzel.\n"
+"Report bugs to <oss@rspwn.com>."
+msgstr ""
+"ავტორი: Cristian Henzel.\n"
+"შეცდომებზე მოიწერეთ: <oss@rspwn.com>."
