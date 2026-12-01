@@ -293,6 +293,8 @@ void read_preferences()
       prefs.search_key = g_strdup(DEF_SEARCH_KEY);
     if (!prefs.offline_key)
       prefs.offline_key = g_strdup(DEF_OFFLINE_KEY);
+    if (!prefs.exclude_windows)
+      prefs.exclude_windows = g_strdup(DEF_EXCLUDE_WINDOWS);
   }
   else
   {
