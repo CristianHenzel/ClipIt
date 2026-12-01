@@ -948,6 +948,9 @@ static GtkWidget *create_tray_menu(GtkWidget *tray_menu, int menu_type) {
 #ifdef HAVE_APPINDICATOR
 
 void create_app_indicator(gint create) {
+	/* Clipboard changes may arrive before the indicator is created. */
+	if (!create && !indicator)
+		return;
 	/* Create the menu */
 	indicator_menu = create_tray_menu(indicator_menu, 2);
 	/* check if we need to create the indicator or just refresh the menu */
