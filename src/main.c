@@ -1082,6 +1082,7 @@ int main(int argc, char **argv) {
 	bindtextdomain(GETTEXT_PACKAGE, CLIPITLOCALEDIR);
 	bind_textdomain_codeset(GETTEXT_PACKAGE, "UTF-8");
 	textdomain(GETTEXT_PACKAGE);
+	setenv("GDK_BACKEND", "x11", 1);
 
 	input_buffer[0] = '\0';
 	input_index = 0;
