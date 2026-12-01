@@ -723,7 +723,7 @@ void show_preferences(gint tab) {
             *alignment, *hbox,
             *vbox;
 
-  GtkWidget *adjustment, *adjustment_small, *adjustment_statics;
+  GtkAdjustment *adjustment, *adjustment_small, *adjustment_statics;
   GtkTreeViewColumn *tree_column;
 
   /* Create the dialog */
@@ -898,9 +898,9 @@ void show_preferences(gint tab) {
   gtk_misc_set_alignment((GtkMisc*)label, 0.0, 0.50);
   gtk_box_pack_start((GtkBox*)hbox, label, FALSE, FALSE, 0);
   ellipsize_combo = gtk_combo_box_text_new();
-  gtk_combo_box_text_append_text((GtkComboBox*)ellipsize_combo, _("Beginning"));
-  gtk_combo_box_text_append_text((GtkComboBox*)ellipsize_combo, _("Middle"));
-  gtk_combo_box_text_append_text((GtkComboBox*)ellipsize_combo, _("End"));
+  gtk_combo_box_text_append_text((GtkComboBoxText*)ellipsize_combo, _("Beginning"));
+  gtk_combo_box_text_append_text((GtkComboBoxText*)ellipsize_combo, _("Middle"));
+  gtk_combo_box_text_append_text((GtkComboBoxText*)ellipsize_combo, _("End"));
   gtk_box_pack_start((GtkBox*)hbox, ellipsize_combo, FALSE, FALSE, 0);
   gtk_box_pack_start((GtkBox*)vbox_history, frame, FALSE, FALSE, 0);
 

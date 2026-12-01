@@ -310,7 +310,7 @@ keybinder_is_modifier (guint keycode)
 	gboolean retval = FALSE;
 
 	mod_keymap = XGetModifierMapping (
-	    GDK_WINDOW_XDISPLAY(gdk_display_get_default()));
+	    GDK_DISPLAY_XDISPLAY(gdk_display_get_default()));
 
 	map_size = 8 * mod_keymap->max_keypermod;
 

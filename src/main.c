@@ -614,7 +614,7 @@ void underline_match(char* match, GtkMenuItem* menu_item, const gchar* menu_labe
   PangoAttrList* attr_list = pango_attr_list_new();
   pango_attr_list_insert (attr_list, underline);
 
-  GtkWidget* gtk_label = gtk_bin_get_child (GTK_BIN (menu_item));
+  GtkLabel* gtk_label = (GtkLabel *) gtk_bin_get_child (GTK_BIN (menu_item));
   gtk_label_set_attributes (gtk_label, attr_list);
 }
 
@@ -638,7 +638,7 @@ gboolean selected_by_input(const GtkWidget *history_menu, const GdkEventKey *eve
     append_to_input_buffer(event->string);
 
   GtkMenuShell* menu = (GtkMenuShell *) history_menu;
-  GList* element = gtk_container_get_children(menu);
+  GList* element = gtk_container_get_children((GtkContainer *) menu);
   GtkMenuItem *menu_item, *first_match = 0;
 
   const gchar* menu_label;
@@ -657,9 +657,9 @@ gboolean selected_by_input(const GtkWidget *history_menu, const GdkEventKey *eve
         first_match = menu_item;
       match_count++;
       underline_match(match, menu_item, menu_label);
-      gtk_widget_set_sensitive(menu_item, true);
+      gtk_widget_set_sensitive((GtkWidget *) menu_item, true);
     } else {
-      gtk_widget_set_sensitive(menu_item, false);
+      gtk_widget_set_sensitive((GtkWidget *) menu_item, false);
     }
     element = element->next;
     count++;
@@ -667,7 +667,7 @@ gboolean selected_by_input(const GtkWidget *history_menu, const GdkEventKey *eve
 
   if (first_match && match_count != prefs.items_menu) {
     gtk_menu_item_select(first_match);
-	gtk_menu_shell_select_item(menu, first_match);
+	gtk_menu_shell_select_item(menu, (GtkWidget *) first_match);
     return TRUE;
   }
   return FALSE;
